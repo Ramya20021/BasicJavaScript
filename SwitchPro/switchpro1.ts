@@ -1,5 +1,5 @@
 let d:number=3
-switch(3)
+switch(d)
 {
     case 1:console.log("Today is Monday")
            break;

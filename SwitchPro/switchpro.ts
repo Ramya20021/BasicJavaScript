@@ -1,5 +1,5 @@
-let d:string="abc"
-switch("abc")
+let d:string="jan"
+switch(d)
 {
    case "jan":console.log("January")
               break;
